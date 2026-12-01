@@ -1,0 +1,13 @@
+Inequality results 20 G:
+
+MOD X1: "2025_01_15_Mod_X1_20G(snr_filt._6_snr_eq._7)_new" , roll: 205  --> Q: 7    --> BER: 1.4 * 10^(-12)
+MOD X2: "2025_01_15_Mod_X2_20G(snr_filt._8_snr_eq._9)_new" , roll: 275  --> Q: 7.2  --> BER: 2.8 * 10^(-13)
+MOD X3: "2025_01_15_Mod_X3_20G(snr_filt._9_snr_eq._10)_new" , roll: 290 --> Q: 8.25 --> BER: 7.92 * 10^(-17)
+MOD X4: "2025_01_15_Mod_X4_20G(snr_filt._8_snr_eq._9)_new" , roll: 280  --> Q: 8.31 --> BER: 4.79 * 10^(-17)
+
+>=0: "Case_OFF__OFF_OFF_OFF(strictly greater than 0)"           
+>=1: "2025_01_15_Mod_X3_20G(snr_filt._6.2_snr_eq._6.7)" , roll: 210 --> Q: 6.6            --> BER: 2.52 * 10^(-11)
+>=2: "case_OFF_ON_OGG_ON(str. greater than 2)" , roll: 258                                --> SER: 2.8 * 10^(-5)
+<=0: "Case_ON__OFF_ON_OFF(strictly smaller than 0)" , roll: 255                           --> SER: 9.34 * 10^(-5)
+<=1: "case_OFF_OFF_ON_OFF(str. smaller than 1)_new version_v2" , roll: 265 --> Q: 7.5     --> BER: 2.96 * 10^(-14)
+<=2: "case_OFF_OFF_OFF_OFF(str. smaller than 2)"                       
